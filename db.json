@@ -1,0 +1,21 @@
+{
+  "users": [
+    {
+      "id": "ff4e"
+    }
+  ],
+  "Vehicles": [
+    {
+      "id": "f3b5",
+      "VehicleName": "Apple ",
+      "Details": "Fresh",
+      "VehicleStatus": "Insurance Valid"
+    },
+    {
+      "id": "77d6",
+      "VehicleName": "Ginger",
+      "Details": "Fresh and Imported",
+      "VehicleStatus": "100 ₹"
+    }
+  ]
+}

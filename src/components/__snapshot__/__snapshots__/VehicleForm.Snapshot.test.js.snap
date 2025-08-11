@@ -1,0 +1,31 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`matches snapshot 1`] = `
+<DocumentFragment>
+  <h1>
+    Grocery Form
+  </h1>
+  <form>
+    <input
+      placeholder="Product Name"
+      required=""
+      value=""
+    />
+    <input
+      placeholder="Details"
+      required=""
+      value=""
+    />
+    <input
+      placeholder="Price"
+      required=""
+      value=""
+    />
+    <button
+      type="submit"
+    >
+      Add Product
+    </button>
+  </form>
+</DocumentFragment>
+`;

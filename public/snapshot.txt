@@ -1,0 +1,62 @@
+//VehicleForm.Snapshot.test.js
+
+import { render } from '@testing-library/react';
+import VehicleForm from '../VehicleForm';   
+ 
+test('matches snapshot', () => {
+  const { asFragment } = render(<VehicleForm />);
+  expect(asFragment()).toMatchSnapshot();
+});
+
+-------
+//Register.test.js
+
+import React from 'react';
+import { render, screen } from '@testing-library/react';
+import Register from './Register';
+
+test('renders Register heading', () => {
+    render(<Register />);
+    expect(screen.getAllByText('Register')[0]).toBeInTheDocument();
+});
+   
+
+test('renders username input', () => {
+    render(<Register />);
+    expect(screen.getByPlaceholderText('Username')).toBeInTheDocument();
+    });
+test('renders password input', () => {
+    render(<Register />);
+    expect(screen.getByPlaceholderText('Password')).toBeInTheDocument();
+});
+test('renders Register button', () => {
+    render(<Register />);
+    expect(screen.getByRole('button', { name: /Register/i })).toBeInTheDocument();
+});
+
+-------------
+VehicleList.test.js
+
+import { render, screen } from '@testing-library/react';
+import VehicleList from './VehicleList';
+
+test('renders Vehicle Records heading', () => {
+  render(<VehicleList />);
+  const heading = screen.getByText(/Vehicle Records/i);
+  expect(heading).toBeInTheDocument();
+});
+
+test('renders Vehicle Records data', () => {
+    render(<VehicleList />);
+    const heading = screen.getByText(/Records/i);
+    expect(heading).toBeInTheDocument();
+  });
+
+  test('renders Vehicle Records data', () => {
+    render(<VehicleList />);
+    const heading = screen.getByText(/Recor/i);
+    expect(heading).toBeInTheDocument();
+  });
+
+  
+
